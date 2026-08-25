@@ -46,3 +46,4 @@ select 'Jun', 20120, 580
 - Revenue increased steadily from January to June.
 - Order volume grew alongside revenue, indicating healthy demand.
 - This report is intentionally lightweight so it can be used as a starter template for a real project.
+- Deployment trigger: 2026-08-25
